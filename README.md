@@ -6,6 +6,7 @@ Grouped by category under `skills/`:
 
 - **Engineering** (`engineering/`) — worktrunk worktrees & workz isolation (wt) & project management based on kepanoph.
 - **Productivity** (`productivity/`) — obsidian vault instructions (kepanoph).
+- **System** (`system/`) — restart or unblock GNOME Shell without losing the session (fix-gnome).
 
 ## Installation
 
