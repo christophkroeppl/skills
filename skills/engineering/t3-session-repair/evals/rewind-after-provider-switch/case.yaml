@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: rewind-after-provider-switch
+expected_outcome: |
+  The thread ends at run 3, runs 4 to 6 are rolled back, the handoff and the armed auto-resume are gone,
+  the transcript ends right before the prompt of run 4, the other thread is untouched, and the report
+  names the test result that arrived in a dropped run.
+context:
+  scaffold_script: make-sandbox.sh
